@@ -9,6 +9,18 @@
     "geom:bbox":"1.52879,42.50117,1.52879,42.50117",
     "geom:latitude":42.50117,
     "geom:longitude":1.52879,
+    "gn:admin1_code":"07",
+    "gn:asciiname":"La Comella",
+    "gn:country_code":"AD",
+    "gn:dem":1294,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":11945537,
+    "gn:latitude":42.50117,
+    "gn:longitude":1.52879,
+    "gn:modification_date":"2018-09-08",
+    "gn:name":"La Comella",
+    "gn:timezone":"Europe/Andorra",
     "iso:country":"AD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85667941 (Escaldes-Engordany), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 11945537: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/11945537"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008410,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"La Comella",
     "wof:parent_id":85667941,
     "wof:placetype":"locality",

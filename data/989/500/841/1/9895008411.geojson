@@ -9,6 +9,18 @@
     "geom:bbox":"1.55983,42.51108,1.55983,42.51108",
     "geom:latitude":42.51108,
     "geom:longitude":1.55983,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Engolasters",
+    "gn:country_code":"AD",
+    "gn:dem":1661,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13442459,
+    "gn:latitude":42.51108,
+    "gn:longitude":1.55983,
+    "gn:modification_date":"2025-07-18",
+    "gn:name":"Engolasters",
+    "gn:timezone":"Europe/Andorra",
     "iso:country":"AD",
     "mailwoman:sources":[
         {
@@ -29,6 +41,11 @@
         {
             "citation":"The hierarchy of WOF region 85667941 (Escaldes-Engordany), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13442459: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13442459"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +70,7 @@
         }
     ],
     "wof:id":9895008411,
-    "wof:lastmodified":1795734941,
+    "wof:lastmodified":1795932319,
     "wof:name":"Engolasters",
     "wof:parent_id":85667941,
     "wof:placetype":"locality",
